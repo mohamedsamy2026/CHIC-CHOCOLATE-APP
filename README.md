@@ -1,0 +1,2 @@
+# CHIC-CHOCOLATE-APP
+Official CHIC CHOCOLATE Android App
